@@ -48,7 +48,7 @@ const menu_data:IMenu[] = [
 	 {
 		id:4,
 		title:'Planes / Membresias',
-		link:'#',
+		link:'/#planes',
 		dropdown_menus:[
 			{id:1,title:"Plan 1", link: "#" },
 			{id:2,title:"Plan 2", link: "#" },
