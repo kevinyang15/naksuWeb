@@ -32,7 +32,9 @@
 <!-- text slider area end -->
 
 <!-- pricing area start -->
+<div id="planes">
 <pricing-area />
+</div>
 <!-- pricing area end -->
 
 <!-- team area start -->
